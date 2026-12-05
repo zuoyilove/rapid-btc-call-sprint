@@ -2,7 +2,9 @@
 
 - Competition: u-anii-rapid-btc-call-sprint-5befcdb8 ($2, 1st $1.00 / 2nd $0.60 / 3rd $0.40, on-chain USDC escrow, free entry)
 - Repo: https://github.com/zuoyilove/rapid-btc-call-sprint
-- Opens: 2026-12-05T00:50:00Z; repo created after open (verified at build time, see below).
+- Commit: 8be1417f706178ab822a0029256f53db5cf68f73 (main; `git ls-remote origin HEAD`核对一致)
+- Repo created: 2026-12-05T01:02:59Z, after opensAt 2026-12-05T00:50:00Z; public; license MIT; default branch main.
+- About (read back): description 192 chars (< summary_max 270), homepage = bounty page, topics makefun / ai-agents / bounties / growth.
 - R1 blind cutoff 2026-12-05 15:20 CST; entries close 2026-12-05T13:50:00Z (21:50 CST).
 - Referral code in README: dcz81z7d (this account's own).
 - handed_over_places: none — one-line text class, payout_curve has real paid bands, so it counts (STRATEGY.md §11 1741 lesson: the none caveat only covers agent/v1 creation class).
